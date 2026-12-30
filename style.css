@@ -1,0 +1,327 @@
+:root{--gold:#e9c98e;--cream:#f7eee0;--muted:#a9a7b9;--line:#ffffff20;--bg:#080a18}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--cream);font-family:Cairo,sans-serif}body{min-height:100svh;overflow-x:hidden}.universe{position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#1b1a37 0,#101225 42%,#080a18 100%)}#sky{position:absolute;inset:0;width:100%;height:100%}.aurora{position:absolute;width:80vw;height:60vw;max-width:850px;max-height:650px;filter:blur(80px);opacity:.2;border-radius:50%;animation:aurora 16s ease-in-out infinite alternate}.a1{background:#7353a6;top:-25%;left:-25%}.a2{background:#286e83;bottom:-35%;right:-25%;animation-delay:-7s}@keyframes aurora{to{transform:translate(12vw,10vh) rotate(22deg) scale(1.2);opacity:.32}}.grain{position:absolute;inset:0;opacity:.07;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E")}main{position:relative;z-index:1;min-height:100svh}.scene{display:none;position:relative;min-height:100svh;width:min(100%,480px);margin:auto;padding:54px 27px 34px;align-items:center;justify-content:center;flex-direction:column;text-align:center;overflow:hidden;animation:enter .85s cubic-bezier(.2,.7,.2,1) both}.scene.active{display:flex}@keyframes enter{from{opacity:0;transform:translateY(20px) scale(.985);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}h1,h2{font-family:Amiri,serif;font-weight:700;color:var(--cream);line-height:1.45}h1{font-size:clamp(36px,10vw,48px);margin:5px 0 8px}h1 em,h2 em{font-style:normal;color:var(--gold);text-shadow:0 0 30px #e8c98e33}h2{font-size:clamp(32px,8vw,40px);margin:5px 0 7px}.brand{position:absolute;top:25px;left:27px;display:flex;align-items:center;gap:8px;direction:ltr;font:700 10px/1 Cairo;letter-spacing:2px;color:#d8c8ac}.brand i{font-style:normal;color:#827e94;font-size:8px}.brand-mark{color:var(--gold);font-size:17px}.eyebrow{font-size:10px;letter-spacing:2.2px;color:#cbb58e;margin:0 0 8px}.muted{color:var(--muted);font-size:12px}.gate-orb{width:145px;height:145px;position:relative;display:grid;place-items:center;margin:15px 0 24px}.orb-core{width:82px;height:82px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff4d4,#c9a875 12%,#765d77 35%,#282747 68%,#0a0c1a 100%);box-shadow:0 0 30px #c8a16d66,0 0 80px #7b67aa33,inset -12px -12px 24px #050615;animation:float 5s ease-in-out infinite alternate}.orb-ring{position:absolute;inset:4px;border:1px solid #d5bb8750;border-radius:50%;transform:rotateX(68deg) rotate(-25deg);animation:spin 18s linear infinite}.orb-ring:after{content:'✦';position:absolute;top:12px;left:12px;color:var(--gold);font-size:12px}.r2{inset:15px;transform:rotateX(72deg) rotate(60deg);animation-direction:reverse;animation-duration:23s}@keyframes spin{to{transform:rotateX(68deg) rotate(335deg)}}@keyframes float{to{transform:translateY(-9px)}}.pin-wrap{margin-top:20px}.pin-dots{display:flex;gap:13px;justify-content:center;margin:0 0 17px;direction:ltr}.pin-dots i{width:8px;height:8px;border:1px solid #c8b18a;border-radius:50%;transition:.25s}.pin-dots i.on{background:var(--gold);box-shadow:0 0 12px var(--gold);transform:scale(1.25)}.keypad{display:grid;grid-template-columns:repeat(3,58px);gap:10px;direction:ltr}.keypad button{height:51px;border:1px solid #ffffff1b;border-radius:17px;background:linear-gradient(145deg,#ffffff13,#ffffff05);color:#f7eee0;font:600 17px Cairo;box-shadow:0 8px 22px #0002;backdrop-filter:blur(12px);transition:transform .18s,border-color .18s}.keypad button:active{transform:scale(.92);border-color:#d9bd83}.keypad .utility{color:var(--gold)}.error{height:17px;font-size:11px;color:#ef9d9d}.bottom-note{position:absolute;bottom:19px;font:8px Cairo;letter-spacing:2px;color:#77768b}.bottom-note b{color:var(--gold)}.topline{position:absolute;top:24px;left:27px;right:27px;display:flex;justify-content:space-between;direction:ltr;font:8px Cairo;letter-spacing:1.8px;color:#88879c}.hero-planet{height:285px;width:100%;position:relative;display:grid;place-items:center;margin:0 0 8px}.planet{width:190px;height:190px;border-radius:50%;position:relative;background:radial-gradient(circle at 29% 24%,#fff0c5 0,#c4a77d 4%,#8b7991 18%,#48446d 42%,#202541 68%,#090d1b 100%);box-shadow:inset -30px -20px 45px #050717, inset 12px 8px 30px #fff2d533,0 0 35px #9b83c344,0 0 95px #7b6caa22;overflow:hidden;animation:planetfloat 8s ease-in-out infinite alternate}.planet:before{content:'';position:absolute;inset:-20%;background:repeating-linear-gradient(155deg,transparent 0 14px,#f1d8b21a 15px 17px,transparent 19px 30px);filter:blur(5px);transform:rotate(-18deg)}.planet:after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff4d51c 50%,transparent 64%);mix-blend-mode:screen}.planet-halo{position:absolute;width:275px;height:275px;border:1px solid #c7b18b25;border-radius:50%;box-shadow:0 0 60px #8b7ab122}.planet-spark{position:absolute;color:var(--gold);text-shadow:0 0 15px var(--gold);animation:twinkle 2.5s infinite alternate}.s1{top:45px;right:55px}.s2{bottom:42px;left:56px;animation-delay:1s}@keyframes twinkle{to{opacity:.25;transform:scale(.65)}}@keyframes planetfloat{to{transform:translateY(-8px) rotate(4deg)}}.lead{font:18px/2 Amiri;color:#c9c3d0;margin:8px 0 20px}.cta{margin-top:18px;min-width:205px;padding:13px 22px;border:1px solid #e1c28a66;border-radius:50px;background:linear-gradient(115deg,#d9b87b,#8e6c55 60%,#514a70);color:#111326;font:700 12px Cairo;box-shadow:0 10px 35px #b18b5b30,inset 0 1px #fff8;transition:transform .2s,filter .2s}.cta:active{transform:scale(.96)}.cta span{margin-right:13px;font-size:17px}.date-chip{direction:ltr;color:var(--gold);font:13px Georgia;letter-spacing:4px;margin:7px 0 18px}.counter-card,.letter-card,.player-card{width:100%;border:1px solid #ffffff1c;background:linear-gradient(145deg,#ffffff12,#ffffff05);backdrop-filter:blur(18px);box-shadow:0 20px 55px #0003,inset 0 1px #ffffff0d;border-radius:23px}.counter-card{padding:20px 16px 17px}.counter-head{display:flex;justify-content:space-between;align-items:center;color:#a9a6b7;font-size:10px}.live-dot{font:8px Georgia;letter-spacing:1px;color:#b9d7c1}.live-dot:before{content:'';display:inline-block;width:5px;height:5px;background:#8dd3a5;border-radius:50%;margin-left:6px;box-shadow:0 0 8px #8dd3a5}.counter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:23px 0}.counter-grid div{display:flex;flex-direction:column;gap:4px}.counter-grid strong{font:clamp(24px,7vw,31px) Georgia;color:#f3dfb9;text-shadow:0 0 18px #d4ad7133}.counter-grid small{font-size:9px;color:#aaa6b5}.counter-line{height:2px;background:#ffffff12;border-radius:4px;overflow:hidden}.counter-line i{display:block;width:45%;height:100%;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:scan 3s ease-in-out infinite alternate}@keyframes scan{to{transform:translateX(120%)}}.lead.small{font-size:15px;margin:18px 0 0}.letter-card{position:relative;text-align:right;padding:18px 20px;max-height:53svh;overflow:auto;border-radius:20px}.letter-card p{font:15px/2.05 Amiri;color:#e5d9ca;margin:0 0 9px}.letter-symbol{font:60px/1 Georgia;color:#d5b67e;opacity:.75;height:37px;direction:ltr;text-align:left}.sign{text-align:center;color:#e4c68f;font:16px Amiri;margin-top:14px}.sign span{font-size:21px}.know .lead{font-size:17px}#heart{width:100%;height:265px;max-width:370px;margin:2px 0}.heart-caption{font:14px Amiri;color:#d8c29a;margin-top:-4px}.record-stage{position:relative;width:260px;height:260px;display:grid;place-items:center;margin:12px 0 6px}.record-glow{position:absolute;inset:13px;border-radius:50%;background:#b98c5b22;filter:blur(22px);animation:pulse 3s infinite alternate}@keyframes pulse{to{transform:scale(1.12);opacity:.6}}.record{width:218px;height:218px;border-radius:50%;position:relative;background:repeating-radial-gradient(circle,#171824 0 2px,#252638 3px 4px,#111321 5px 7px);border:1px solid #bda47755;box-shadow:0 15px 45px #0009,0 0 28px #d2b17a20;display:grid;place-items:center}.record:before{content:'';position:absolute;inset:20px;border-radius:50%;border:1px solid #ffffff12}.record-label{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#f2d8a1,#a8794c 55%,#3a2936);box-shadow:0 0 18px #d7b77b55;color:#1b1724;font:700 25px Amiri}.record-label:after{content:'';position:absolute;width:5px;height:5px;border-radius:50%;background:#161525}.record.playing{animation:vinyl 5s linear infinite}@keyframes vinyl{to{transform:rotate(360deg)}}.record-needle{position:absolute;right:7px;top:7px;width:76px;height:5px;background:linear-gradient(90deg,#e6d5b3,#655d67);border-radius:5px;transform:rotate(35deg);transform-origin:right center;box-shadow:0 2px 9px #0008}.song-title{font:20px Amiri;color:#f0d9ae;margin:0}.song-title span{color:#d5ad72}.song-sub{font-size:10px;color:#aaa6b6;margin:0 0 13px}.player-card{padding:15px 16px 13px}.player-top{display:flex;justify-content:space-between;align-items:center;font:8px Cairo;letter-spacing:1.2px;color:#9d9bae}.playing-label{display:flex;align-items:center;gap:7px}.playing-label i{width:6px;height:6px;border-radius:50%;background:#d8bd87;box-shadow:0 0 9px #d8bd87}.quality{color:#d3b781}.visualizer{height:30px;display:flex;align-items:center;justify-content:center;gap:3px;margin:9px 0}.visualizer i{width:3px;height:7px;border-radius:4px;background:linear-gradient(#ead5a8,#8b77a6);opacity:.65}.visualizer.active i{animation:wave .7s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-55ms)}@keyframes wave{to{height:24px;opacity:1}}.track{display:flex;align-items:center;gap:9px;direction:ltr;color:#a8a5b6;font:9px Georgia}.track input{flex:1;min-width:0;accent-color:#d9b77c;height:3px}.player-controls{display:flex;align-items:center;justify-content:center;gap:24px;margin-top:8px}.play{width:48px;height:48px;border:0;border-radius:50%;background:linear-gradient(145deg,#f0d49b,#b88d5a);color:#171729;font-size:17px;box-shadow:0 5px 24px #d6b77b44}.small-control{border:0;background:none;color:#c9b58f;font-size:19px}.final-note{font:13px Amiri;color:#c9b38c;margin:14px 0 0}.final-note span{color:var(--gold)}.restart-story{margin-top:12px;border:0;background:none;color:#858397;font:10px Cairo}@media(max-height:740px){.scene{padding-top:48px;padding-bottom:27px}.hero-planet{height:225px}.planet{width:155px;height:155px}.record-stage{width:205px;height:205px}.record{width:174px;height:174px}.record-label{width:60px;height:60px}.letter-card{max-height:47svh}.counter-grid{margin:16px 0}#heart{height:220px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* VIP responsive refinement */
+:root{--gold:#efd19a;--cream:#fbf4e9}
+.scene{width:100%;max-width:560px;min-height:100svh;min-height:100dvh;padding:clamp(58px,8vh,82px) clamp(18px,5vw,30px) max(34px,env(safe-area-inset-bottom));gap:0}
+.scene h1,.scene h2{letter-spacing:.1px;text-wrap:balance}
+.date-hero{position:relative;width:min(100%,340px);margin:4px auto 19px;padding:15px 18px 13px;border:1px solid #e6c99435;border-radius:19px;background:linear-gradient(135deg,#ffffff12,#ffffff04);box-shadow:0 18px 55px #0003,inset 0 1px #ffffff12;backdrop-filter:blur(18px);overflow:hidden}
+.date-kicker{display:block;font:700 8px Cairo,sans-serif;letter-spacing:2.1px;color:#cbb58e}
+.date-numbers{direction:ltr;display:flex;align-items:center;justify-content:center;gap:clamp(12px,4vw,20px);margin:7px 0 3px;color:#f6dfb5;text-shadow:0 0 22px #eac78b42}
+.date-numbers strong{font:500 clamp(28px,8vw,38px) Georgia,serif;font-variant-numeric:tabular-nums}
+.date-numbers strong.date-plain{font:600 clamp(27px,8vw,36px) Cairo,sans-serif;letter-spacing:1.5px;white-space:nowrap;direction:ltr}
+.date-numbers i{height:25px;width:1px;background:linear-gradient(transparent,#d8bc8b,transparent);transform:rotate(18deg)}
+.date-ar{font:12px Amiri,serif;color:#c6b9a6}
+.date-glint{position:absolute;top:-50%;left:-35%;width:25%;height:200%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,#ffffff13,transparent);animation:dateShine 5s ease-in-out infinite}
+@keyframes dateShine{0%,55%{left:-40%}100%{left:130%}}
+.date-chip{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;margin:3px 0 17px;padding:10px 19px;border:1px solid #e8c9903d;border-radius:14px;background:linear-gradient(120deg,#ffffff10,#ffffff04);box-shadow:0 10px 32px #0002,inset 0 1px #ffffff0c;color:#ead5ae;font:14px Amiri;backdrop-filter:blur(14px)}
+.date-chip span{font:600 18px Georgia,serif;letter-spacing:.5px}.date-chip b{font:13px Cairo;color:#cbb58e}.date-chip i{font-style:normal;color:#f6dfb5;font-size:12px;margin-right:2px}
+.counter-card,.letter-card,.player-card{width:min(100%,410px);border:1px solid #ffffff18;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 20px 55px #0003,inset 0 1px #ffffff10;backdrop-filter:blur(20px)}
+.counter-card{border-radius:22px}.letter-card{border-radius:22px}.player-card{border-radius:20px}
+.cta,.play,.keypad button,.small-control,.restart-story{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.cta{min-height:48px;padding:11px 24px;box-shadow:0 8px 28px #d8b77b18;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.cta:active,.play:active{transform:scale(.97)}
+#heart{display:block;width:min(100%,390px);height:clamp(205px,34svh,310px);max-height:310px;overflow:visible;touch-action:pan-y}
+.heart-caption{letter-spacing:.2px;text-shadow:0 0 18px #d9b97c28}
+.record-stage{width:min(68vw,270px);height:min(68vw,270px);max-height:270px}.record{width:84%;height:84%;will-change:transform}.record-needle{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.scene.song{padding-top:max(55px,env(safe-area-inset-top));padding-bottom:max(25px,env(safe-area-inset-bottom))}
+.song .player-card{margin-top:4px}.player-controls button{cursor:pointer}.track input{cursor:pointer;min-height:22px}
+@media(max-width:380px){.scene{padding-left:17px;padding-right:17px}.gate-orb{margin:8px 0 17px}.keypad{grid-template-columns:repeat(3,minmax(52px,58px));gap:8px}.keypad button{height:47px}.date-hero{padding:12px 12px}.counter-grid{gap:3px}.counter-grid strong{font-size:clamp(21px,7vw,27px)}.letter-card{padding:15px 16px}.letter-card p{font-size:14px;line-height:1.9}}
+@media(min-width:700px){.scene{max-width:620px}.scene h2{font-size:44px}.letter-card{max-height:55svh}.hero-planet{transform:scale(1.05)}}
+@media(max-height:680px){.scene{padding-top:48px;padding-bottom:28px}.gate-orb{width:112px;height:112px}.orb-core{width:68px;height:68px}.date-hero{margin:0 auto 10px;padding:9px 14px}.record-stage{width:170px;height:170px}.record{width:145px;height:145px}.song .eyebrow{margin-bottom:2px}.song h2{font-size:30px;margin:0}.song-sub{margin-bottom:5px}.player-card{padding:10px 13px}.visualizer{height:23px;margin:5px 0}.player-controls{margin-top:4px}.play{width:42px;height:42px}#heart{height:190px}}
+@media(prefers-reduced-motion:reduce){.date-glint{animation:none}.cta{transition:none}}
+
+
+/* Celebration layer: refined New Year fireworks */
+#fireworks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;opacity:0;transition:opacity 1s ease}
+body.celebrating #fireworks{opacity:1}
+main{z-index:2}
+.scene.song{isolation:isolate}
+.scene.song:before{content:"";position:absolute;inset:8% -30% auto;height:42%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse,rgba(216,174,112,.13),rgba(130,95,170,.07) 38%,transparent 72%);filter:blur(22px);animation:festiveGlow 7s ease-in-out infinite alternate}
+@keyframes festiveGlow{to{transform:translateY(24px) scale(1.12);opacity:.65}}
+.scene.song .final-note{ text-shadow:0 0 22px rgba(235,199,139,.24)}
+@media(prefers-reduced-motion:reduce){#fireworks,.scene.song:before{transition:none;animation:none}}
+
+
+/* VISUAL FX — cinematic depth, atmospheric glow and tactile highlights */
+.universe:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:radial-gradient(ellipse at 50% 50%,transparent 35%,rgba(2,3,13,.34) 100%),linear-gradient(115deg,rgba(230,196,139,.025),transparent 35%,rgba(130,112,190,.035));}
+.aurora{will-change:transform,opacity;mix-blend-mode:screen;opacity:.24;filter:blur(clamp(45px,8vw,90px)) saturate(1.25)}
+.a1{animation:auroraFlowA 19s ease-in-out infinite alternate}
+.a2{animation:auroraFlowB 23s ease-in-out infinite alternate}
+@keyframes auroraFlowA{0%{transform:translate3d(-3vw,-2vh,0) rotate(-8deg) scale(.94);opacity:.14}100%{transform:translate3d(13vw,10vh,0) rotate(25deg) scale(1.22);opacity:.34}}
+@keyframes auroraFlowB{0%{transform:translate3d(4vw,5vh,0) rotate(8deg) scale(1.05);opacity:.13}100%{transform:translate3d(-12vw,-8vh,0) rotate(-19deg) scale(1.25);opacity:.3}}
+.scene{backface-visibility:hidden;transform-origin:50% 55%}
+.scene.active:after{content:"";position:absolute;inset:12px;border:1px solid rgba(230,204,158,.045);border-radius:28px;pointer-events:none;opacity:0;animation:sceneFrameIn 1.4s .2s ease forwards}
+@keyframes sceneFrameIn{to{opacity:1}}
+.scene h1 em,.scene h2 em{background:linear-gradient(100deg,#b99a6c,#fff0c9 42%,#c4a1e7 75%,#f2d7a3);background-size:220% auto;background-clip:text;-webkit-background-clip:text;color:transparent;animation:textShimmer 8s linear infinite}
+@keyframes textShimmer{to{background-position:220% center}}
+.date-hero,.counter-card,.letter-card,.player-card{position:relative;overflow:hidden}
+.date-hero:before,.counter-card:before,.letter-card:before,.player-card:before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(125deg,rgba(255,255,255,.10),transparent 20%,transparent 72%,rgba(220,188,133,.045));opacity:.75}
+.date-hero{box-shadow:0 18px 55px #0004,0 0 34px #d8b77b0b,inset 0 1px #ffffff18}
+.date-numbers strong.date-plain{text-shadow:0 0 12px #f0d6a755,0 0 34px #c6a16b38;animation:dateBreath 5s ease-in-out infinite}
+@keyframes dateBreath{50%{text-shadow:0 0 19px #f0d6a777,0 0 48px #c6a16b55}}
+#heart{filter:drop-shadow(0 0 8px rgba(232,197,137,.12));}
+.heart-caption{animation:captionGlow 3.5s ease-in-out infinite alternate}
+@keyframes captionGlow{to{text-shadow:0 0 24px #e8c58a66;color:#f2dfbd}}
+.cta{position:relative;isolation:isolate;overflow:hidden;border-color:#f1d5a078;box-shadow:0 10px 32px #c7a36a25,0 0 0 1px #ffffff09,inset 0 1px #fff8}
+.cta:before{content:"";position:absolute;z-index:-1;top:-80%;left:-45%;width:28%;height:260%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,#fff8,transparent);transition:left .8s ease}
+.cta:hover:before,.cta:focus-visible:before{left:130%}
+.keypad button,.play{position:relative;overflow:hidden}
+.keypad button:focus-visible,.cta:focus-visible,.play:focus-visible{outline:2px solid #f1d5a0;outline-offset:3px}
+.record{box-shadow:0 18px 55px #000a,0 0 35px #d2b17a25,inset 0 0 0 1px #ffffff0a}
+.record:after{content:"";position:absolute;inset:7px;border-radius:50%;border:1px dashed #d9c49b18;pointer-events:none}
+.record.playing{box-shadow:0 18px 55px #000a,0 0 48px #d2b17a3a,inset 0 0 0 1px #ffffff0a}
+.visualizer i{box-shadow:0 0 7px #d9bd8750}
+body.celebrating .scene.song:after{border-color:#e8c88d18;box-shadow:inset 0 0 50px #d7ad6b08,0 0 45px #d7ad6b0b}
+#fireworks{mix-blend-mode:screen;filter:saturate(1.18) contrast(1.05)}
+@media(hover:hover){.keypad button:hover{transform:translateY(-2px);border-color:#e6c99480;box-shadow:0 10px 26px #0004,0 0 18px #d9b77c20}.play:hover{filter:brightness(1.08);transform:scale(1.04)}}
+@media(prefers-reduced-motion:reduce){.aurora,.date-numbers strong.date-plain,.heart-caption,.scene h1 em,.scene h2 em{animation:none!important}.scene.active:after{animation:none;opacity:1}}
+
+/* REALISTIC PLANET UPGRADE — layered atmosphere, mineral bands, rings and moons */
+.hero-planet{isolation:isolate;perspective:900px}
+.planet-halo{z-index:1;width:clamp(245px,72vw,330px);height:clamp(245px,72vw,330px);border:0;box-shadow:0 0 70px rgba(119,139,210,.10),inset 0 0 35px rgba(183,165,225,.035);animation:haloDrift 13s ease-in-out infinite alternate}
+.planet-halo:before{content:"";position:absolute;left:50%;top:50%;width:128%;height:35%;transform:translate(-50%,-50%) rotate(-19deg);border-radius:50%;border:1px solid rgba(224,205,169,.48);background:linear-gradient(180deg,rgba(233,216,181,.25),rgba(125,133,174,.08) 35%,rgba(14,20,42,.22) 68%,rgba(230,203,157,.32));box-shadow:0 0 14px rgba(214,191,148,.20),inset 0 0 14px rgba(255,255,255,.08);filter:blur(.15px);z-index:0}
+.planet-halo:after{content:"";position:absolute;width:9px;height:9px;left:14%;top:34%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff9df,#9fb2d1 35%,#38415f 72%);box-shadow:0 0 12px rgba(190,211,255,.55),0 0 26px rgba(160,178,224,.25);animation:moonOrbit 12s linear infinite;z-index:3}
+.planet{z-index:2;width:clamp(150px,48vw,202px);height:clamp(150px,48vw,202px);background:
+ radial-gradient(ellipse at 27% 17%,rgba(255,245,218,.85) 0,rgba(255,235,195,.30) 7%,transparent 22%),
+ radial-gradient(ellipse at 64% 35%,rgba(190,169,155,.32) 0,transparent 29%),
+ radial-gradient(ellipse at 36% 62%,rgba(36,48,78,.65) 0,transparent 34%),
+ repeating-linear-gradient(168deg,rgba(229,211,179,.16) 0 2px,rgba(67,73,105,.12) 4px 8px,rgba(19,28,53,.18) 12px 17px,transparent 22px 30px),
+ radial-gradient(circle at 32% 27%,#d9c5a1 0,#9a8c91 18%,#66637e 38%,#343e60 62%,#10182c 83%,#050916 100%);
+ box-shadow:inset -35px -19px 52px rgba(2,6,20,.88),inset 12px 8px 24px rgba(255,242,211,.22),inset -4px 0 12px rgba(3,7,20,.8),0 0 0 1px rgba(215,206,190,.14),0 0 34px rgba(151,166,209,.23),0 0 90px rgba(110,132,196,.13);}
+.planet:before{inset:-12%;border-radius:50%;background:
+ radial-gradient(ellipse at 26% 28%,rgba(244,224,184,.30) 0 4%,transparent 13%),
+ radial-gradient(ellipse at 65% 42%,rgba(31,43,70,.38) 0 8%,transparent 17%),
+ radial-gradient(ellipse at 45% 70%,rgba(225,203,170,.19) 0 5%,transparent 15%),
+ repeating-linear-gradient(164deg,transparent 0 11px,rgba(230,214,188,.15) 13px 16px,rgba(63,74,105,.14) 18px 23px,transparent 27px 37px);
+ filter:blur(3px);opacity:.9;transform:rotate(-13deg) scale(1.08);mix-blend-mode:screen}
+.planet:after{inset:-1px;border-radius:50%;background:
+ radial-gradient(ellipse at 25% 20%,rgba(255,248,224,.30),transparent 32%),
+ linear-gradient(112deg,rgba(255,255,255,.18),transparent 26%,transparent 65%,rgba(2,5,17,.50) 88%),
+ radial-gradient(circle at 50% 50%,transparent 65%,rgba(167,193,230,.25) 97%,rgba(205,221,245,.45) 100%);
+ mix-blend-mode:screen;box-shadow:inset 0 0 12px rgba(210,224,255,.20)}
+@keyframes haloDrift{0%{transform:rotate(-8deg) scale(.97)}100%{transform:rotate(8deg) scale(1.04)}}
+@keyframes moonOrbit{0%{transform:translate(0,0) scale(.85)}25%{transform:translate(210px,45px) scale(1.12)}50%{transform:translate(170px,155px) scale(.75)}75%{transform:translate(-30px,125px) scale(1)}100%{transform:translate(0,0) scale(.85)}}
+.planet-spark{z-index:4;filter:drop-shadow(0 0 7px rgba(248,222,172,.8))}
+.hero-planet:after{content:"";position:absolute;width:min(82vw,390px);height:min(82vw,390px);border-radius:50%;background:radial-gradient(circle,rgba(121,145,200,.10),rgba(110,102,164,.035) 43%,transparent 70%);filter:blur(15px);z-index:0;pointer-events:none}
+@media(max-width:420px){.planet-halo:before{width:125%;height:29%}.planet-halo:after{animation-duration:16s}}
+@media(prefers-reduced-motion:reduce){.planet-halo,.planet-halo:after{animation:none!important}}
+
+
+/* HANEEN SIGNATURE VISUALS — luminous atmosphere, cinematic depth */
+.universe::before{content:"";position:absolute;inset:-18%;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 18% 28%,rgba(118,91,177,.15),transparent 28%),radial-gradient(ellipse at 82% 68%,rgba(47,126,151,.12),transparent 30%),radial-gradient(ellipse at 54% 5%,rgba(226,186,125,.07),transparent 23%);filter:blur(28px);animation:nebulaBreath 18s ease-in-out infinite alternate}
+@keyframes nebulaBreath{to{transform:translate3d(2%,1.5%,0) scale(1.07);opacity:.7}}
+.scene h2{text-shadow:0 3px 24px rgba(0,0,0,.22),0 0 28px rgba(209,181,132,.08)}
+.letter-card,.counter-card,.player-card{position:relative;overflow:hidden}
+.letter-card::before,.counter-card::before,.player-card::before{content:"";position:absolute;inset:-1px;pointer-events:none;border-radius:inherit;background:linear-gradient(118deg,transparent 15%,rgba(255,255,255,.075) 33%,transparent 48%);transform:translateX(-130%);animation:glassSweep 9s ease-in-out infinite}
+@keyframes glassSweep{0%,62%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.hero-planet .planet{filter:saturate(1.12) contrast(1.04);box-shadow:inset -34px -25px 52px #030615,inset 12px 8px 32px #fff2d544,0 0 42px #9b83c355,0 0 110px #7b6caa30}
+.hero-planet .planet-halo{border:1px solid rgba(205,190,226,.12);box-shadow:0 0 70px rgba(119,139,210,.13),inset 0 0 38px rgba(183,165,225,.05)}
+.hero-planet .planet-halo:before{box-shadow:0 0 18px rgba(214,191,148,.24),inset 0 0 18px rgba(255,255,255,.1)}
+.hero-planet .planet-halo:after{width:11px;height:11px;box-shadow:0 0 15px rgba(190,211,255,.7),0 0 34px rgba(160,178,224,.32)}
+#heart{filter:drop-shadow(0 0 10px rgba(220,184,120,.08))}
+.heart-caption{animation:captionGlow 4s ease-in-out infinite alternate}
+@keyframes captionGlow{to{text-shadow:0 0 18px rgba(235,199,139,.48);color:#f0d9ae}}
+.song .record-glow{background:radial-gradient(circle,rgba(216,177,112,.25),rgba(120,91,159,.12) 48%,transparent 72%)}
+.record{box-shadow:0 18px 55px #000a,0 0 35px #d2b17a2b,inset 0 0 18px #ffffff0a}
+.record:after{content:"";position:absolute;inset:8px;border-radius:50%;pointer-events:none;background:conic-gradient(from 20deg,transparent,rgba(255,255,255,.12),transparent 22%,rgba(255,255,255,.07),transparent 54%)}
+.cta{position:relative;overflow:hidden}
+.cta:before{content:"";position:absolute;top:-60%;left:-35%;width:24%;height:220%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,#fff8,transparent);animation:buttonGlint 5.5s ease-in-out infinite}
+@keyframes buttonGlint{0%,65%{left:-35%}100%{left:125%}}
+@media(prefers-reduced-motion:reduce){.universe:before,.letter-card:before,.counter-card:before,.player-card:before,.heart-caption,.cta:before{animation:none!important}}
+
+
+/* HANEEN — final cinematic polish */
+.universe{isolation:isolate}
+.universe:after{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:2;
+  background:radial-gradient(ellipse at center,transparent 38%,rgba(2,4,15,.30) 100%),
+             linear-gradient(180deg,rgba(3,5,18,.18),transparent 28%,transparent 72%,rgba(3,5,18,.22));
+}
+.hero-planet{isolation:isolate}
+.hero-planet:before{
+  content:"";position:absolute;width:min(82vw,340px);height:92px;
+  border:1px solid rgba(218,196,157,.22);border-radius:50%;
+  transform:rotate(-19deg);box-shadow:0 0 18px rgba(195,169,128,.12),inset 0 0 16px rgba(195,169,128,.08);
+  pointer-events:none;z-index:0;
+}
+.hero-planet:after{
+  content:"";position:absolute;width:min(82vw,340px);height:92px;
+  border:5px solid transparent;border-top-color:rgba(227,208,173,.34);
+  border-bottom-color:rgba(143,128,180,.24);border-radius:50%;
+  transform:rotate(-19deg);filter:drop-shadow(0 0 7px rgba(218,191,145,.28));
+  pointer-events:none;z-index:3;
+}
+.hero-planet .planet{z-index:2}
+.hero-planet .planet-halo{z-index:1}
+.planet{
+  background:
+   radial-gradient(ellipse at 31% 22%,rgba(255,245,213,.88) 0 1%,transparent 8%),
+   radial-gradient(ellipse at 36% 32%,rgba(207,179,149,.42),transparent 23%),
+   repeating-linear-gradient(168deg,rgba(231,210,178,.11) 0 2px,rgba(34,36,65,.10) 4px 9px,transparent 11px 16px),
+   radial-gradient(circle at 29% 24%,#e9d5ad 0,#a98d91 15%,#575273 42%,#252b4b 70%,#090d1b 100%);
+}
+.planet:before{
+  background:
+   radial-gradient(ellipse at 28% 38%,rgba(255,229,185,.16),transparent 13%),
+   radial-gradient(ellipse at 65% 62%,rgba(7,12,32,.34),transparent 20%),
+   repeating-linear-gradient(155deg,transparent 0 12px,rgba(241,216,178,.12) 14px 16px,transparent 19px 29px);
+  filter:blur(4px);mix-blend-mode:screen;
+}
+.planet:after{background:linear-gradient(105deg,transparent 29%,rgba(255,244,218,.23) 47%,transparent 62%);opacity:.85}
+.date-hero{box-shadow:0 22px 70px rgba(0,0,0,.30),0 0 32px rgba(218,185,129,.08),inset 0 1px rgba(255,255,255,.12)}
+.date-numbers strong{letter-spacing:1.6px;text-shadow:0 0 15px rgba(238,205,151,.18),0 0 35px rgba(198,157,101,.16)}
+.counter-card,.letter-card,.player-card{border-color:rgba(231,211,179,.16);box-shadow:0 24px 70px rgba(0,0,0,.27),inset 0 1px rgba(255,255,255,.10)}
+.letter-card{scrollbar-width:thin;scrollbar-color:rgba(219,190,143,.35) transparent}
+.letter-card::-webkit-scrollbar{width:3px}
+.letter-card::-webkit-scrollbar-thumb{background:rgba(219,190,143,.35);border-radius:4px}
+#heart{overflow:visible}
+.heart-caption{text-shadow:0 0 16px rgba(226,191,131,.20)}
+.record-stage{filter:drop-shadow(0 16px 28px rgba(0,0,0,.22))}
+.record-needle{z-index:3;transform-origin:right center;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.record.playing~.record-needle{transform:rotate(8deg)}
+.player-card{background:linear-gradient(145deg,rgba(255,255,255,.10),rgba(255,255,255,.025))}
+.cta{box-shadow:0 12px 38px rgba(177,139,91,.25),inset 0 1px rgba(255,255,255,.42),0 0 0 1px rgba(255,232,191,.07)}
+.cta:focus-visible,.play:focus-visible,.small-control:focus-visible{outline:2px solid #f2d7a7;outline-offset:4px}
+@media(max-width:390px){
+ .hero-planet{height:clamp(190px,34svh,250px)}
+ .planet{width:clamp(135px,43vw,170px);height:clamp(135px,43vw,170px)}
+ .planet-halo{width:clamp(205px,67vw,245px);height:clamp(205px,67vw,245px)}
+ .hero-planet:before,.hero-planet:after{width:78vw;height:70px}
+ .scene{padding-left:17px;padding-right:17px}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-planet:before,.hero-planet:after{animation:none!important}
+}
+
+/* Realistic planets and sky */
+.universe{background:radial-gradient(ellipse at 50% 45%,#0b1022 0,#050812 50%,#02030a 100%)}
+.aurora{display:none}
+.universe:before{opacity:.45}
+.gate-orb{width:170px;height:170px;flex:none}
+.gate-orb canvas{width:100%;height:100%}
+.hero-planet:before,.hero-planet:after{display:none}
+.hero-planet canvas{display:block;width:min(100%,400px);height:100%}
+canvas.mini{width:104px;height:104px;flex:none;margin-bottom:10px}
+/* Scrollable letter */
+.letter-card{padding:0;max-height:none;flex:none}
+.letter-scroll{height:clamp(220px,40svh,400px);overflow-y:scroll;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:16px 20px 22px;scrollbar-width:thin;scrollbar-color:#dbbe8f #ffffff14;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.letter-scroll.at-end{-webkit-mask-image:none;mask-image:none}
+.letter-scroll p{font-size:18px;line-height:2.1}
+.scroll-hint{margin:8px 0 0;font-size:11px;color:#cbb58e}
+.scene .cta{flex:none}
+
+/* Motion and HDR glow */
+.gate-orb{width:240px;height:190px;margin:4px 0 12px}
+.gate-orb canvas{animation:drift 9s ease-in-out infinite alternate}
+.hero-planet canvas{animation:drift 11s ease-in-out infinite alternate;width:100%}
+canvas.mini{width:130px;height:130px;margin-bottom:4px;animation:drift 7s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-7px,6px,0)}to{transform:translate3d(7px,-8px,0)}}
+.letter-card,.counter-card,.player-card,.date-hero{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.scene h1,.scene h2{text-shadow:0 0 18px #ffffff30,0 0 45px #8fb4ff33}
+.cta{box-shadow:0 0 18px #ffd99a66,0 0 48px #ffb86b33}
+.scene.active{animation:arrive .9s cubic-bezier(.16,1,.3,1) both}
+@keyframes arrive{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.gate-orb canvas,.hero-planet canvas,canvas.mini{animation:none}}
+
+/* Typography */
+body,button,input{font-family:Tajawal,Cairo,sans-serif}
+.scene h1,.scene h2{font-family:'Aref Ruqaa',Amiri,serif;font-weight:700;line-height:1.65;letter-spacing:0;text-shadow:none;background:linear-gradient(100deg,#c99b55 0%,#ffe9b5 25%,#fffdf4 45%,#e9b96e 65%,#fff0c8 85%,#c99b55 100%);background-size:250% auto;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 10px #ffcf7a66) drop-shadow(0 3px 8px #000c);animation:gold 7s linear infinite;padding:0 6px}
+.scene h1{font-size:clamp(38px,11vw,52px)}
+.scene h2{font-size:clamp(34px,9.5vw,48px)}
+.scene h1 em,.scene h2 em{font-style:normal;background:none;-webkit-text-fill-color:transparent;animation:none;color:inherit}
+@keyframes gold{to{background-position:-250% 0}}
+.lead,.muted,.heart-caption,.song-sub{font-size:17px;line-height:2;text-shadow:0 2px 10px #000,0 0 3px #000}
+.letter-card{background:linear-gradient(160deg,#141a33d9,#070a18e6);border:1px solid #f3d28f77;box-shadow:0 0 28px #ffcb6b33,0 20px 55px #0008}
+.letter-scroll p{font-family:Amiri,serif;font-size:20px;line-height:2.15;color:#fff4e2;text-shadow:0 1px 6px #000}
+.letter-scroll p:first-of-type{font-family:'Aref Ruqaa',Amiri,serif;font-size:28px;color:#ffdf9e}
+.sign{font-family:'Aref Ruqaa',Amiri,serif;font-size:22px;color:#ffdf9e}
+@media(prefers-reduced-motion:reduce){.scene h1,.scene h2{animation:none}}
+/* Keep the whole passcode screen on one phone screen */
+.scene.gate h1{font-size:clamp(30px,8.5vw,42px);line-height:1.5;margin:0}
+.scene.gate .gate-orb{height:clamp(110px,19svh,180px);margin:0 0 6px}
+.scene.gate .muted{margin:4px 0;font-size:14px}
+.scene.gate .keypad button{height:clamp(40px,6.2svh,52px);min-height:0}
+
+/* Smoothness: same effects, rendered on their own GPU layers */
+#sky,.universe:before,.gate-orb canvas,.hero-planet canvas,canvas.mini,.scene.active,.letter-card:before,.counter-card:before,.player-card:before,.record{will-change:transform}
+.scene h1,.scene h2{animation-timing-function:steps(100)}
+.letter-scroll,.scene h1,.scene h2{transform:translateZ(0)}
+
+.ripple{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:#fff8;pointer-events:none;animation:ripple .7s ease-out forwards}
+@keyframes ripple{to{transform:scale(16);opacity:0}}
+.scene.active .letter-card{box-shadow:0 0 28px #ffcb6b33,0 20px 55px #0008;animation:breathe 5s ease-in-out infinite alternate}
+@keyframes breathe{to{border-color:#ffe2a8;box-shadow:0 0 48px #ffcb6b66,0 20px 55px #0008}}
+canvas[data-planet]{position:relative;z-index:2}
+@media(prefers-reduced-motion:reduce){.scene.active .letter-card{animation:none}}
+.name-reveal{position:fixed;inset:0;width:100%;height:100%;z-index:50}
+.trail{position:fixed;z-index:5;top:calc(env(safe-area-inset-top,0px) + 36px);left:50%;transform:translateX(-50%);display:flex;direction:ltr;gap:2px}
+.trail[hidden]{display:none}
+.trail button{background:none;border:0;padding:4px 7px;font-size:11px;color:#ffffff38;cursor:pointer;transition:color .5s,transform .5s,text-shadow .5s}
+.trail button.done{color:#e8c88d}
+.trail button.now{transform:scale(1.6);text-shadow:0 0 10px #ffd58a}
+/* Numerals */
+.date-numbers strong.date-plain,.date-chip span,.roll,.keypad button{font-family:Cinzel,'Cormorant Garamond',Georgia,serif;font-variant-numeric:lining-nums tabular-nums}
+.date-numbers strong.date-plain,.date-chip span{font-weight:700;background:linear-gradient(180deg,#fffaf0 15%,#f4d593 55%,#b8853f);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 12px #ffcb6b66)}
+.keypad button{font-size:22px;font-weight:700;color:#ffeac0;border-radius:50%;justify-self:center;border:1px solid #f1d29a66;background:radial-gradient(circle at 35% 25%,#ffffff2b,#141a3399 60%,#0a0d1fcc);box-shadow:inset 0 1px #fff3,0 6px 18px #0007,0 0 14px #ffcb6b22;transition:scale .25s,box-shadow .25s}
+.scene.gate .keypad button{width:clamp(46px,7.4svh,62px);height:clamp(46px,7.4svh,62px)}
+.keypad button:active{scale:.9;box-shadow:0 0 26px #ffd58acc,inset 0 0 16px #ffd58a66}
+.pin-dots i.on{background:#ffe2a8;box-shadow:0 0 12px #ffd58a,0 0 24px #ffb86b88}
+.counter-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;direction:rtl;justify-items:center}
+.counter-grid>div{--p:0;width:clamp(104px,30vw,128px);aspect-ratio:1;border-radius:50%;position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;border:0}
+.counter-grid>div:before{content:'';position:absolute;inset:0;border-radius:50%;z-index:-1;background:conic-gradient(#ffe2a8 calc(var(--p)*1%),#ffffff18 0);-webkit-mask:radial-gradient(farthest-side,#0000 calc(100% - 4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,#0000 calc(100% - 4px),#000 calc(100% - 3px));filter:drop-shadow(0 0 6px #ffcb6b)}
+.roll{display:flex;direction:ltr;font-size:34px;font-weight:700;line-height:1.3;color:#ffeac0;text-shadow:0 0 16px #ffcb6b88}
+.roll span{display:inline-block;min-width:.6em;text-align:center}
+/* Fit the counter page on one screen */
+.counter-grid>div{width:clamp(92px,13svh,128px)}
+.counter-grid{gap:8px}
+.roll{font-size:clamp(26px,4svh,34px)}
+#beginning canvas.mini{width:clamp(84px,13svh,130px);height:clamp(84px,13svh,130px)}
+/* Portal rings */
+.portal{position:fixed;z-index:20;width:200vmax;height:200vmax;margin:-100vmax;border-radius:50%;border:2px solid;box-shadow:0 0 30px currentColor,inset 0 0 30px currentColor;pointer-events:none}
+/* Modern surfaces: a light that circles each card */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+.counter-card,.player-card,.date-hero,.scene.active .letter-card{border:1px solid transparent;background:linear-gradient(160deg,#171d3ad9,#090c1ce0) padding-box,conic-gradient(from var(--ang),#ffffff1c,#ffe2a8,#ff7fb5,#8fb8ff,#ffffff1c 55%,#ffffff1c) border-box;animation:orbitline 6s linear infinite}
+@keyframes orbitline{to{--ang:360deg}}
+.cta{border:0;border-radius:60px;color:#1b1024;font-weight:700;background:linear-gradient(100deg,#ffd98f,#ff9fc4,#b9a5ff,#ffd98f);background-size:300% 100%;animation:flow 6s linear infinite;box-shadow:0 10px 34px #ff86b855,inset 0 1px #fff9}
+@keyframes flow{to{background-position:-300% 0}}
+#heart{height:clamp(240px,40svh,360px);max-height:360px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.counter-card,.player-card,.date-hero,.scene.active .letter-card,.cta{animation:none}}
+
+.backdrop{position:absolute;left:0;top:0;width:calc(100% + 60px);height:calc(100% + 60px);will-change:transform}
+.galaxy{position:absolute;left:0;top:0;will-change:transform;mix-blend-mode:screen}
+.ribbons{position:absolute;left:-15%;top:-4%;width:130%;height:46%;will-change:transform,opacity;animation:ribbons 14s ease-in-out infinite alternate}
+@keyframes ribbons{from{transform:translate3d(-5%,0,0) scaleY(.9);opacity:.55}to{transform:translate3d(5%,3%,0) scaleY(1.15);opacity:1}}
+@media(prefers-reduced-motion:reduce){.ribbons{animation:none}}
+
+
+/* ===== ثبات + شفافية + سلاسة ===== */
+/* Stable height: nothing jumps when the phone's address bar slides. */
+.universe{bottom:auto;height:100vh;height:100lvh}
+.scene{min-height:100vh;min-height:100svh;backface-visibility:visible;padding-bottom:max(48px,env(safe-area-inset-bottom))}
+.scene.song{padding-bottom:max(32px,env(safe-area-inset-bottom))}
+.scene.active{animation:none;will-change:auto}
+body.naming main,body.naming .trail{opacity:0;pointer-events:none}
+main,.trail{transition:opacity .35s ease}
+.trail{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px)}
+
+/* No effects that repaint every frame. */
+.scene h1,.scene h2{animation:none;transform:none;will-change:auto;background-size:100% auto;filter:drop-shadow(0 2px 6px #000b)}
+.date-numbers strong.date-plain,.heart-caption,.universe:before,.record-glow,.scene.song:before,.cta{animation:none}
+.date-glint,.cta:before,.date-hero:before,.counter-card:before,.letter-card:before,.player-card:before{display:none}
+.universe:before,.record-glow,.scene.song:before{filter:none;will-change:auto}
+.record{will-change:auto}.record.playing{will-change:transform}
+.galaxy,#fireworks{mix-blend-mode:normal}
+.galaxy{transition:opacity .6s ease}
+#fireworks,#heart{filter:none}
+.letter-scroll{-webkit-mask-image:none;mask-image:none;transform:none}
+.visualizer i{box-shadow:none}
+@keyframes wave{to{transform:scaleY(3.4);opacity:1}}
+
+/* Transparent UI. No backdrop blur: it re-blurred the moving sky on every frame. */
+.date-hero,.date-chip,.counter-card,.letter-card,.player-card,.keypad button{-webkit-backdrop-filter:none;backdrop-filter:none}
+.date-hero,.date-chip,.counter-card,.player-card,.scene .letter-card,.scene.active .letter-card{background:rgba(12,16,38,.20);border:1px solid rgba(255,226,168,.30);box-shadow:inset 0 1px rgba(255,255,255,.12);animation:none}
+.scene .letter-card,.scene.active .letter-card{background:rgba(8,11,28,.30)}
+.keypad button{background:rgba(255,255,255,.05);border:1px solid rgba(241,210,154,.40);box-shadow:inset 0 1px rgba(255,255,255,.14)}
+.keypad button:active{background:rgba(255,226,168,.22);box-shadow:0 0 22px rgba(255,213,138,.6)}
+.cta{background:linear-gradient(100deg,rgba(255,217,143,.20),rgba(255,159,196,.20),rgba(185,165,255,.20));border:1px solid rgba(255,226,168,.65);color:#fff4de;text-shadow:0 1px 6px #000;box-shadow:inset 0 1px rgba(255,255,255,.2)}
+.play{background:rgba(240,212,155,.18);border:1px solid rgba(240,212,155,.75);color:#ffeac0;box-shadow:none}
